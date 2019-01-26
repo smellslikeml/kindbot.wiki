@@ -1,7 +1,7 @@
 Welcome to the Kindbot wiki!
 
 ## About Kindbot
-![Kindbot](http://kindbot.io/images/kindbot_mounted.jpg)
+![Kindbot](http://kindbot.io/images/banner.jpg)
 Kindbot is an environmental controller that uses machine learning to control environmental factors, monitor plant health, and log grow stats. It is designed to work in small spaces and can control any appliance you can plug into a [tp-link smart strip](https://www.amazon.com/Smart-Power-Strip-Outlets-TP-Link/dp/B07G95FFN3).
 
 ## Build your own Kindbot
